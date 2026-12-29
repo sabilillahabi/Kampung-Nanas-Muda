@@ -1,0 +1,40 @@
+name: KNM Skill Library QC
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - 'infra/**'
+  pull_request:
+    branches:
+      - main
+      - develop
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: knm-qc-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  skill-qc:
+    name: Validate, test and verify packages
+    # Do not run standard-hosted CI automatically if the repository is made private.
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact event commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Print runtime versions
+        run: |
+          python3 --version
+          git --version
+      - name: Run KNM QC
+        run: python3 infrastructure/run_qc.py
