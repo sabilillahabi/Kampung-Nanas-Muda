@@ -1,0 +1,28 @@
+# Muse compatibility: launch checklist
+
+**Current status: NOT TESTED in Muse.** The source format intentionally uses a small portable skill-folder convention: lowercase hyphenated name, YAML frontmatter with `name` and `description`, Markdown instructions, and optional local `scripts/` and `assets/`. This is a candidate import format; it does not establish that Muse supports all these resources or that GitHub synchronization exists.
+
+## Before installation
+
+1. Export/inventory the existing installed skills (exact names, versions, trigger descriptions and files if available). The old 52-skill inventory has not been supplied; duplicate/conflicting instructions are not audited.
+2. Compare triggers, scope, version and overlapping high-risk instructions. Keep old state recoverable; don't uninstall, overwrite, or bulk-install for an experiment. Identify a single isolated test agent/session.
+3. Confirm the actual Muse import format and file size limits from working example or UI. If only single-skill upload exists, use a single directory package consistent with that format; don't assume the role ZIP is directly installable. Do not change permissions or supply account credentials.
+4. With approval, install one harmless shared skill (evidence/versioning) in the test environment. Verify discovery, targeted activation vs unrelated prompt, and resource-file accessibility. Run helper with the synthetic fixture; if execution unavailable, the skill's manual procedure remains usable and script execution is NOT TESTED.
+5. Validate one specialist per role with [acceptance cases](../benchmarks/ACCEPTANCE_CASES.md), separately from production. Record exact imported revision, input/output, time, failures and rollback. Only then choose which role pack to approve.
+6. Keep current Phase 00 and other production gates in force; this library doesn't authorize production or alter any operational standard without founder approval.
+
+## Observations vs assumptions
+
+| Capability | Evidence status |
+|---|---|
+| Group coordination and small-file Network relay via commander | Reported verified in KNM operational tests |
+| Markdown document receipt and one cross-review | Reported verified in Phase 00 interim |
+| Global shared filesystem | Not established; per-connection folders reportedly isolated |
+| GitHub public repository | Distribution location, not evidence of direct Muse import |
+| Automatic syncing/update | NOT TESTED |
+| Import of SKILL.md plus scripts/assets | NOT TESTED |
+| Role ZIP and master ZIP directly installable | NOT TESTED; archive format is a distribution convenience |
+| Multiple skills activation/precedence | NOT TESTED |
+| Legacy duplicate/conflict audit | BLOCKED pending inventory |
+
+Use the precise version (commit or archive SHA-256) for compatibility results. Stop on unsupported import or instructions conflict. Never label the library installed based on repo availability.

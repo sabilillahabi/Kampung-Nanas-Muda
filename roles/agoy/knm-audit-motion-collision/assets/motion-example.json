@@ -1,0 +1,1 @@
+{"units":"m","max_gap_s":0.11,"contacts":["left_foot"],"samples":[{"t":0.0,"contacts":{"left_foot":{"position":[0,0,0],"planted":true,"interval":"L1"}}},{"t":0.1,"contacts":{"left_foot":{"position":[0.01,0,0],"planted":true,"interval":"L1"}}},{"t":0.2,"contacts":{"left_foot":{"position":[0.2,0.1,0],"planted":false}}}]}

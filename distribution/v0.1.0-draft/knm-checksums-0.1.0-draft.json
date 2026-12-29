@@ -1,0 +1,50 @@
+{
+  "version": "0.1.0-draft",
+  "archives": {
+    "knm-aboy-0.1.0-draft.zip": {
+      "bytes": 11844,
+      "sha256": "765b319a661d6a7cbf3773278b66eebd76e39a00b9841e281a47bfc12177bdd6",
+      "members": 11
+    },
+    "knm-agoy-0.1.0-draft.zip": {
+      "bytes": 17554,
+      "sha256": "f1a99f779d158f1105f0b2fbcf723514bef435b98d435c609e9109d27d54f54e",
+      "members": 18
+    },
+    "knm-alek-0.1.0-draft.zip": {
+      "bytes": 9685,
+      "sha256": "330a2105ddb084d15681c2038a0950ccd18a91c442601a80677545ffefde3067",
+      "members": 9
+    },
+    "knm-belek-0.1.0-draft.zip": {
+      "bytes": 10118,
+      "sha256": "38b845ac4716f2cec030291d03a21e05d7b9ad450feb3a87bca88aa83c88fb9e",
+      "members": 9
+    },
+    "knm-butet-0.1.0-draft.zip": {
+      "bytes": 11969,
+      "sha256": "e96ad5f3b1f460c5697d9626503adb0001a88496b862dbe7b41ae04dcaa310db",
+      "members": 10
+    },
+    "knm-cipet-0.1.0-draft.zip": {
+      "bytes": 9958,
+      "sha256": "98bbda49d1db84ebbe27720515574f2bb2a529076a86d74f92c58a5f9bfb48ae",
+      "members": 9
+    },
+    "knm-juned-0.1.0-draft.zip": {
+      "bytes": 10084,
+      "sha256": "3fe555458af4a2447011f3766b406e96964ce8bc91fbde2be775b56e43e9ed69",
+      "members": 9
+    },
+    "knm-opet-0.1.0-draft.zip": {
+      "bytes": 10007,
+      "sha256": "08492001ea397f37b58143abd9553088fcc3bc604635d34645dd807b4015cb77",
+      "members": 9
+    },
+    "knm-master-0.1.0-draft.zip": {
+      "bytes": 62453,
+      "sha256": "c8c498fe3c551b31ea17f7c3b5d86e7b6b5132ef7750bcc66e049b3b59f94073",
+      "members": 53
+    }
+  }
+}

@@ -33,6 +33,8 @@ python3 -m unittest discover -s tests -v
 python3 tools/build_packs.py --output dist
 ```
 
+Prebuilt draft role archives are in [distribution/v0.1.0-draft](distribution/v0.1.0-draft). Verify each checksum against the distribution manifest before testing.
+
 The pack builder makes eight role ZIPs (each contains the four shared skills plus matching specialist skills), a master source ZIP, and a SHA-256 release manifest. ZIPs are distribution artifacts; source and history remain here. They are **drafts**, not proof of Muse installation compatibility.
 
 ### Validation scope
