@@ -13,3 +13,5 @@ description: "Use for Three.js storyboards, camera blocking, composition, axis c
 
 ## Shot record
 Shot ID | beat | action & changed state | camera position+orientation | projection/FOV | start/end time | actor/prop positions | screen direction | cut motivation | key evidence frame | risk and fallback.
+
+A6 storyboard & A7 blocking: stable SCxx-SHxx, requirement_id, Juned world-truth IDs, Continuity Ledger before/after state; ensure each visual requirement fits A5; any new fact or asset → STOP/BLOCKED/escalate. Safe area/crop and UI exclusion per decided platform; measured silent retell against expected beats, first frame/0–3 s/peak proof plan, not universal pacing. A6/A7/A8 need Juned sign-off before A9. Cipet specifies visual-readability tests; Belek independently accepts actual silhouette/value contrast/relative scale in target shot size/camera distance. Source: PRODUCTION_PIPELINE §§3,5–8.

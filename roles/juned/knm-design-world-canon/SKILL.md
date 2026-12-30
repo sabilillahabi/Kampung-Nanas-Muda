@@ -15,3 +15,6 @@ Start with project's premise, intended audience, visual grammar, realism/fantasy
 
 ## Canon record
 ID | fact/rule | status (proposal/approved/deprecated) | source decision | scope | affected locations/characters | exceptions | change history. Preserve earlier version. Send concise asset dependency list to Butet/Aboy and story-facing rules to Cipet.
+
+## Canon registry and presentation interface
+Juned owns world truth, one authority for stable IP/rule/character/profession/routine/relation/location/continuity IDs; prefix changes require permanent aliases, old IDs retired not reused. Distinguish studio/IP/world/character-society/production layers. Use ID + status/source version; unknown IDs null or BLOCKED, never mint IDs in other roles. Identity Sheet includes characteristic vocabulary, speaking rhythm, forbidden utterances, subtext, stress response and action signature; relation_id or explicit null. Continuity Ledger entries include scene_refs (SC), shot_refs (SC-SH), requirement_id, before/after state, source version and status. Review A6/A7/A8 world truth before A9; send minimum extract to Cipet. New lore/character/identity is Full Review; no active IP now. Source: CREATIVE_STANDARDS §§3–5, PRODUCTION_PIPELINE §§3,7–8.

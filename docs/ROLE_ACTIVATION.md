@@ -1,6 +1,6 @@
 # Role activation and handoff
 
-Use a skill only when it matches the task and the artifact exists. Avoid loading all skills for every message. Discover via frontmatter description, open the relevant SKILL.md, then load scripts/assets only when a matching diagnostic is needed.
+Deployment HOLD; follow approved OS r5 + detached errata and the Founder Risk-Based QC decision. Phase 01 remains NOT AUTHORIZED. Use a skill only when it matches the task and the artifact exists. Avoid loading all skills for every message. Discover via frontmatter description, open the relevant SKILL.md, then load scripts/assets only when a matching diagnostic is needed.
 
 | Role | Select skill by task | Handoff |
 |---|---|---|

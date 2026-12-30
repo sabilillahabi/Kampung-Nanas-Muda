@@ -2,6 +2,8 @@
 
 **Current status: NOT TESTED in Muse.** The source format intentionally uses a small portable skill-folder convention: lowercase hyphenated name, YAML frontmatter with `name` and `description`, Markdown instructions, and optional local `scripts/` and `assets/`. This is a candidate import format; it does not establish that Muse supports all these resources or that GitHub synchronization exists.
 
+Installation/deployment remains HOLD. These steps are a future, separately authorized compatibility test plan, not instructions to install now.
+
 ## Before installation
 
 1. Export/inventory the existing installed skills (exact names, versions, trigger descriptions and files if available). The old 52-skill inventory has not been supplied; duplicate/conflicting instructions are not audited.
@@ -9,14 +11,15 @@
 3. Confirm the actual Muse import format and file size limits from working example or UI. If only single-skill upload exists, use a single directory package consistent with that format; don't assume the role ZIP is directly installable. Do not change permissions or supply account credentials.
 4. With approval, install one harmless shared skill (evidence/versioning) in the test environment. Verify discovery, targeted activation vs unrelated prompt, and resource-file accessibility. Run helper with the synthetic fixture; if execution unavailable, the skill's manual procedure remains usable and script execution is NOT TESTED.
 5. Validate one specialist per role with [acceptance cases](../benchmarks/ACCEPTANCE_CASES.md), separately from production. Record exact imported revision, input/output, time, failures and rollback. Only then choose which role pack to approve.
-6. Keep current Phase 00 and other production gates in force; this library doesn't authorize production or alter any operational standard without founder approval.
+6. Keep Phase 01 NOT AUTHORIZED and skill deployment HOLD until distinct approval; this library doesn't authorize production or alter any operational standard without founder approval.
 
 ## Observations vs assumptions
 
 | Capability | Evidence status |
 |---|---|
 | Group coordination and small-file Network relay via commander | Reported verified in KNM operational tests |
-| Markdown document receipt and one cross-review | Reported verified in Phase 00 interim |
+| Markdown file receipt and cross-review | Verified on Phase 00 reported legs; not all pairs |
+| ZIP receipt | Aboy→Agoy/Belek r5 reported in targeted delta QC (260883 bytes); other legs/sizes NOT TESTED |
 | Global shared filesystem | Not established; per-connection folders reportedly isolated |
 | GitHub public repository | Distribution location, not evidence of direct Muse import |
 | Automatic syncing/update | NOT TESTED |

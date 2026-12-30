@@ -12,3 +12,5 @@ description: "Use for independent creative QC of stylized character sculpt, silh
 6. Deliver evidence frames/screenshots, positional observations, severity, proposed correction, preserved strengths, and review coverage. Review corrected candidate under same conditions.
 
 Visual quality is independent from numeric triangle counts. A clean technical test does not prove visual PASS.
+
+Cipet defines required silhouette readability/value contrast/relative scale per hero/support/background shot size and distance; Belek verifies actual output in matched target crop, neutral view and grayscale value check, with reference scale and evidence. Inspect LOD switch/wardrobe clipping at declared camera distances if applicable. S1 identity/silhouette wrong or core action unreadable => FAIL/BLOCKED; S2 visible at target => NEEDS REVISION; S3 material readability/identity/continuity/rights => NEEDS REVISION; S4 taste labeled opinion. No score overrides failed gate. Source: QC_FRAMEWORK §§3,6–7, ASSET_DEVELOPMENT_STANDARD §13.

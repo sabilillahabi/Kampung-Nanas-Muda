@@ -14,9 +14,10 @@ ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/"infrastructure"))
 sys.path.insert(0,str(ROOT/"tools"))
 from audit_library import audit
-from public_guard import scan
+from public_guard import scan, APPROVED_OS
 from verify_distribution import safe_entries, verify, compare_contents
 from build_packs import make
+VERSION=json.loads((ROOT/"manifest.json").read_text())["version"]
 
 class AuditTests(unittest.TestCase):
     def mini(self,root, name="knm-foo", description="Use for representative task."):
@@ -110,8 +111,8 @@ class ZipTests(unittest.TestCase):
     def test_changed_committed_archive(self):
         with tempfile.TemporaryDirectory() as tmp:
             distribution=Path(tmp)/"distribution"
-            shutil.copytree(ROOT/"distribution/v0.1.0-draft",distribution)
-            f=distribution/"knm-aboy-0.1.0-draft.zip"
+            shutil.copytree(ROOT/"distribution"/f"v{VERSION}",distribution)
+            f=distribution/f"knm-aboy-{VERSION}.zip"
             with zipfile.ZipFile(f,"a") as z:z.writestr("extra/private.txt","synthetic")
             r=verify(ROOT,distribution=distribution)
             self.assertTrue(any("SHA-256" in x for x in r["findings"]))
@@ -119,13 +120,13 @@ class ZipTests(unittest.TestCase):
     def test_content_drift_with_rehashed_archive(self):
         with tempfile.TemporaryDirectory() as tmp:
             distribution=Path(tmp)/"distribution"
-            shutil.copytree(ROOT/"distribution/v0.1.0-draft",distribution)
-            path=distribution/"knm-aboy-0.1.0-draft.zip"
+            shutil.copytree(ROOT/"distribution"/f"v{VERSION}",distribution)
+            path=distribution/f"knm-aboy-{VERSION}.zip"
             contents=safe_entries(path)
             contents["knm-work-contract/SKILL.md"]+=b"\nchanged"
             with zipfile.ZipFile(path,"w") as z:
                 for name,b in contents.items():z.writestr(name,b)
-            receipt=distribution/"knm-checksums-0.1.0-draft.json"
+            receipt=distribution/f"knm-checksums-{VERSION}.json"
             m=json.loads(receipt.read_text());m["archives"][path.name]={"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"bytes":path.stat().st_size,"members":len(contents)}
             receipt.write_text(json.dumps(m))
             r=verify(ROOT,distribution=distribution)

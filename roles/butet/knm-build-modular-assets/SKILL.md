@@ -15,3 +15,5 @@ Define host archetype, body revision, attachment anchors, units, axes, fit and a
 
 ## Fit matrix
 Asset ID | host revision | slot | anchors | pose set tested | clipping frames/location | LOD/material variant | verdict. Use NOT TESTED for untested combinations.
+
+Require versioned rig_profile and body_class for wardrobe/clip compatibility. Use versioned manifest with ID/type/class, units/axes/scale/named pivot/socket, collision layer proposal, dependencies, rights, hash and references to Juned/Cipet IDs (null if not issued). Map hero/support/background to actual shot size and camera distance; explicitly choose clipping test distance, record LOD transitions only if beneficial and invisible in shot. Keep PBR renderer-neutral; no universal texture/bone budget. Source: ASSET_DEVELOPMENT_STANDARD §§2,4–10,13.

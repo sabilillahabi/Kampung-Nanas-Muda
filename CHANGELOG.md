@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0-draft — SOP–Skill Alignment candidate
+
+- Aligned all 30 playbooks to the approved OS r5, detached errata, and Founder approval of Risk-Based QC.
+- Sharpened claim labels, receiver-independent relay, track eligibility, canon/presentation boundaries, architecture proposal and deferred benchmark criteria.
+- Retained six diagnostics; added regression coverage and exact hash-pinned public OS artifact exception.
+- Retains prior draft ZIPs; no installation, production, market or runtime tests.
+
 ## 0.1.0-draft — initial candidate
 
 - Added 4 shared operating skills and 26 role-specific playbooks for eight studio roles.

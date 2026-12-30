@@ -13,3 +13,5 @@ description: "Use for independent mesh geometry, normals, triangle/index integri
 
 ## Visual regression
 Match baseline camera, scale, light and native resolution. Inspect shoulder, jaw, wrists, knees, shoes, hair and material transitions; refer aesthetic judgments to Belek. A clean numeric report does not mean aesthetically acceptable.
+
+For a skinned candidate require named/versioned rig_profile, body class compatibility and actual runtime skin/animation playback; static encoded weights cannot establish deformation, UV, normals or topology manifold. Verify glTF spec, KNM contract and runtime separately. Record budget as observed vs PROPOSAL, actual scene aggregate if measured; no unresolved Major, no PASS without required actual evidence. Source: TECHNICAL_STANDARDS §5, ASSET_DEVELOPMENT_STANDARD §§5,7,11.

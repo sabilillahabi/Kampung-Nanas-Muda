@@ -13,3 +13,5 @@ description: "Use to independently benchmark frame timing, rendering and simulat
 
 ## Benchmark record
 Environment | build/hash | workload | render settings | sample count/warmup | p50/p95/max ms | frame target | observed memory | correctness/visual differences | verdict.
+
+Require named target device/browser matrix, fixed resolution/DPR and warmup, scene-wide draw calls/geometry/texture/memory and frame-time distribution with ≥3 comparable runs for proposed validation; headless results labeled. Supplied frame timings only: no profiling or guaranteed FPS from helper. Numeric budgets/thresholds remain PROPOSAL until approved calibration; deferred benchmark rows NOT TESTED. Source: TECHNICAL_STANDARDS §5, ASSET_DEVELOPMENT_STANDARD §5, BENCHMARK_TRACEABILITY_MATRIX.

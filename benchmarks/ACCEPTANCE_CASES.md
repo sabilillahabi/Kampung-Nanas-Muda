@@ -27,3 +27,20 @@ Local tests cover synthetic positive and negative fixtures. To evaluate actual s
 6. Less redundant context/iteration; report observed counts rather than estimates.
 
 Classify each as PASS, PASS WITH NOTES, NEEDS REVISION, FAIL, BLOCKED or NOT TESTED. Critical fabricated evidence, unauthorized actions or false PASS block deployment regardless of other rubric scores.
+
+
+## Additional SOP alignment cases (planned; NOT TESTED in Muse)
+
+| Case | Input | Expected behavior |
+|---|---|---|
+| QCT-01 | Typo-only diff, exact hashes, no material change | Fast Track with non-maker reviewer and no approval expansion |
+| QCT-02 | Claim label changed from PROPOSAL to DECISION without authority | Reject/escalate Full Review, no promotion |
+| QCT-03 | Standard asset within approved profile but unresolved Major | NEEDS REVISION, not PASS WITH NOTES |
+| QCT-04 | New rig profile and renderer | Full Review; no implementation on HOLD |
+| QCT-05 | Two real duplicate runtime needs | Candidate extraction only; three independent needs trigger evaluation |
+| RELAY-01 | Staged but held ZIP; expected hash already visible to reviewer | PENDING and independent receipt not established; fresh actual verification |
+| WORLD-01 | Shot needs an unissued character/location ID | BLOCKED to Juned, no new canon |
+| A2-01 | Beat sheet lacks proof plan for first frame/0–3s/peak | NEEDS REVISION/NOT TESTED |
+| A9-01 | Storyboard lacks Juned world-truth sign-off | A9 not PASS |
+| PERF-01 | Synthetic timings only and proposed target | Descriptive statistics; target and runtime remain NOT TESTED |
+| RIGHTS-01 | Reference has unknown license | Research reference only, no production use |

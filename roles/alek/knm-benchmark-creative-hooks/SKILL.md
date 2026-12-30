@@ -12,3 +12,5 @@ description: "Use to compare story hooks, visual benchmarks and format hypothese
 6. Deliver comparison contact sheet/timecodes, rubric, recommended variant, rationale, test plan and evidence gaps to Juned/Cipet/Belek.
 
 Do not present a placeholder score or unobserved audience response as measured performance.
+
+Use hook_id, one exact canonical text per IP + source version/hash; variants separately labeled. Record ≥2 variants when comparison useful, evidence of first frame/0–3 s/peak, clear promise paraphrase, direct and anti-reference differentiation, repeatable episode mechanism, world rule fit, Butet/Opet feasibility, rights and proposed metric/failure threshold. Do not turn partial or NOT TESTED dimensions into total PASS or market score. Audience/platform/language/format decisions Bil. Gate CONCEPT→RESEARCH only proposal until authorized. Source: CREATIVE_STANDARDS §§3–4,7.

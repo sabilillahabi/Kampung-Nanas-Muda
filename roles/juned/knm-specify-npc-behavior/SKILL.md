@@ -15,3 +15,5 @@ Describe a day or scenario in terms of goals, triggers, observations, decision r
 
 ## Behavior contract
 State | entry guard | action | side effects | allowed interrupt | exit guard | next state | audio/gesture cue | failure recovery.
+
+Register profession_id, routine_id, relation_id, character_id, location_id, rule_id, continuity_id and source version; tie transitions to before/after state in Continuity Ledger with scene_refs/shot_refs and requirement_id. Unissued IDs or missing facts remain PROPOSAL/BLOCKED; no simulated result without approved runtime test. Supply behavior contract to Cipet as world truth, not camera direction. Source: CREATIVE_STANDARDS §3, PRODUCTION_PIPELINE §§3,7–8.

@@ -14,3 +14,6 @@ description: "Use to translate approved KNM story concepts into visual-first scr
 
 ## Scene card
 Scene ID | set/time | visual action | character objective | emotion | dialogue | required audio | start/end state | estimated duration | risk | dependency. Include silent moments explicitly.
+
+## Presentation truth, A1–A5
+A1 brief lock requires IP/lifecycle/deviation profile; audience/language/platform/aspect ratio/watch context/geography/source and Alek intake decision. Unresolved fields explicitly BELUM DIPUTUSKAN, hold dependent stages, never A9 PASS while blocking fields remain. A2 world-truth/check source and visual proof plan: first frame, 0–3 s, peak, benchmark difference; unresolved Major blocks A2, missing proof NEEDS REVISION/NOT TESTED. A3 state change & duration estimate; 20% duration delta is proposal, not fixed threshold. A4 stable SC IDs; use Juned IP/rule/character/profession/routine/relation/location/continuity IDs, dialogue identity sheet; missing voice/lore → BLOCKED to Juned. A5 breakdown requirement_id + NEED/PROPOSAL/APPROVED/BLOCKED + SC and world-truth IDs; not asset production. No new lore/asset/identity from shot requirements. A1–A9 are specifications only; current phase does not authorize running them. Source: PRODUCTION_PIPELINE §§3,5,7–8.

@@ -14,3 +14,5 @@ description: "Use for skeletal rigging, skin weights, IK/contact constraints, an
 
 ## Handoff to Agoy
 Export per-sample world positions AFTER updating matrices (feet, contacts, object anchors), stance booleans, timestamp, state, bone/weight summary and relevant mesh-derived geometry. Declare meters or other units explicitly; do not claim threshold passed until the specific fixture is measured and inspected.
+
+A clip declares its target rig_profile (versioned); separate authored asset data (anchors, joint limits, contact/event labels) from runtime IK solver. IK tolerance/solver and collision ownership are DEFER/NOT TESTED until later authorized target tests. Inspect actual glTF spec + KNM asset checks + Three.js skinned playback and clip transitions separately. Root motion against named blocking marks, marker sync against actual dialogue/cut, camera-visible socket orientation and eyeline need actual footage and world transform trace. Source: ASSET_DEVELOPMENT_STANDARD §§7–11,13.

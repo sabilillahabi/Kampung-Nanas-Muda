@@ -13,3 +13,5 @@ description: "Use to design fair deterministic simulation experiments, investiga
 
 ## Failure strategy
 If evidence is unavailable, prepare reproducible test design rather than inventing a benchmark. If optimization changes visual output or simulation behavior, flag trade-off; have reviewer independently reproduce.
+
+Before any authorized prototype specify target matrix, renderer capability/fallback, headless vs device distinction, scene aggregate draw calls/geometry/texture/memory and frame-time distribution (p50/p95/max); pin native resolution/DPR, settings, warmup and ≥3 comparable runs. WebGPU/TSL conditional, PBR renderer-neutral first; WebGL/glTF candidate not adoption. Numeric targets remain PROPOSAL/NOT TESTED, no claims of benchmark closure. Source: TECHNICAL_STANDARDS §§4–5, ASSET_DEVELOPMENT_STANDARD §5.
