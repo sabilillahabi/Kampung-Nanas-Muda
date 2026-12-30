@@ -1,0 +1,29 @@
+{
+  "fps": 24,
+  "total_frames": 48,
+  "position_tolerance": 0.001,
+  "actors": ["A", "B"],
+  "props": ["cube"],
+  "shots": [
+    {
+      "id": "SC01-SH01",
+      "start_frame": 0,
+      "end_frame": 24,
+      "before": {"cube": {"position": [0,1,0], "holder": {"actor":"A","hand":"R"}}},
+      "after": {"cube": {"position": [1,1,0], "holder": {"actor":"B","hand":"L"}}},
+      "events": [{"frame":12,"prop":"cube","from":{"actor":"A","hand":"R"},"to":{"actor":"B","hand":"L"}}],
+      "screen_right_world": [1,0,0],
+      "screen_motion": {"cube":"right"}
+    },
+    {
+      "id": "SC01-SH02",
+      "start_frame": 24,
+      "end_frame": 48,
+      "before": {"cube": {"position": [1,1,0], "holder": {"actor":"B","hand":"L"}}},
+      "after": {"cube": {"position": [1,0,0], "holder": null}},
+      "events": [{"frame":36,"prop":"cube","from":{"actor":"B","hand":"L"},"to":null}],
+      "screen_right_world": [1,0,0],
+      "screen_motion": {"cube":"still"}
+    }
+  ]
+}
