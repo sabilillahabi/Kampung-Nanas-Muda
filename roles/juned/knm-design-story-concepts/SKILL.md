@@ -14,3 +14,5 @@ description: "Use to pitch original story concepts, one-shot or longer narrative
 
 ## Pitch card
 Logline | visual hook | character goal | cause/effect beats | ending/payoff | world rules | unique assets | high-risk animation | audience hypothesis (unverified) | format/duration estimate. Send one recommended pitch plus trade-offs, not ten shallow ideas.
+
+Maintain all portfolio IPs at CONCEPT. Audience, language, platform, format and geography are assumptions until Bil decision; no activation. IP Identity Card: auditable audience/differentiator hypotheses (source, collection method/date/status), visual identity proposal, anti-reference, rights IDs/status and feasibility basis per visual promise. Keep one exact canonical hook per IP with hook_id and source hash; alternatives as labeled variants (propose two to test), not simultaneous official hooks. CONCEPT→RESEARCH proposed gate: complete card, hook intake, direct/anti-reference benchmark or plan with stop criteria, per-promise feasibility, named reviewers. NOT TESTED feasibility blocks dependent gate; confirmed evidence, not narrative enthusiasm, needed. Source: CREATIVE_STANDARDS §§3–4.

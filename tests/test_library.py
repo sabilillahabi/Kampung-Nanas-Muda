@@ -4,6 +4,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"tools"))
 from validate_library import validate
 from build_packs import make
+VERSION=json.loads((ROOT/"manifest.json").read_text())["version"]
 def load(rel):
     p=ROOT/rel;spec=importlib.util.spec_from_file_location(p.stem,p)
     m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
@@ -19,10 +20,10 @@ class LibraryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)/"one";other=Path(t)/"two"
             r=make(out);self.assertEqual(r,make(other));self.assertEqual(len(r),9);self.assertEqual(len(list(out.iterdir())),10)
-            with zipfile.ZipFile(out/"knm-butet-0.1.0-draft.zip") as z:
+            with zipfile.ZipFile(out/f"knm-butet-{VERSION}.zip") as z:
                 skills=[n for n in z.namelist() if n.endswith("/SKILL.md")]
                 self.assertEqual(len(skills),8);self.assertNotIn("knm-orchestrate-production/SKILL.md",skills)
-            with zipfile.ZipFile(out/"knm-master-0.1.0-draft.zip") as z:self.assertEqual(sum(n.endswith("/SKILL.md") for n in z.namelist()),30)
+            with zipfile.ZipFile(out/f"knm-master-{VERSION}.zip") as z:self.assertEqual(sum(n.endswith("/SKILL.md") for n in z.namelist()),30)
             with self.assertRaises(ValueError):make(out)
     def test_manifest_detection(self):
         script=ROOT/"shared-core/knm-evidence-versioning/scripts/manifest.py"
@@ -67,5 +68,21 @@ class LibraryTests(unittest.TestCase):
         m=load(PERF+"scripts/profile_frames.py");d=fixture(PERF+"assets/frames-example.json")
         r=m.summarize(d);self.assertEqual(r["sample_count"],5);self.assertEqual(r["median_ms"],16);self.assertEqual(r["over_budget_count"],0)
         d["frame_ms"][0]=0
+        with self.assertRaises(ValueError):m.summarize(d)
+    def test_dag_self_review_rejected(self):
+        m=load(PLAN+"scripts/validate_plan.py");d=fixture(PLAN+"assets/plan-example.json")
+        d["tasks"][0]["reviewer"]=d["tasks"][0]["owner"]
+        with self.assertRaisesRegex(ValueError,"self-review"):m.validate(d)
+    def test_mesh_without_skin_not_tested(self):
+        m=load(MESH+"scripts/audit_mesh.py");d=fixture(MESH+"assets/mesh-example.json")
+        del d["skin"];self.assertEqual(m.audit(d)["skin"]["status"],"NOT TESTED")
+    def test_motion_no_coverage_not_zero(self):
+        m=load(MOTION+"scripts/audit_motion.py");d=fixture(MOTION+"assets/motion-example.json")
+        for s in d["samples"]:s["contacts"]["left_foot"]["planted"]=False
+        r=m.audit(d)["contacts"]["left_foot"]
+        self.assertEqual(r["eligible_pairs"],0);self.assertIsNone(r["median_speed"])
+    def test_performance_warmup_only_rejected(self):
+        m=load(PERF+"scripts/profile_frames.py");d=fixture(PERF+"assets/frames-example.json")
+        d["warmup_count"]=len(d["frame_ms"])
         with self.assertRaises(ValueError):m.summarize(d)
 if __name__=="__main__":unittest.main()

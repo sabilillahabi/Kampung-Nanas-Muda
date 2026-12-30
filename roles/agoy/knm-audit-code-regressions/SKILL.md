@@ -12,4 +12,6 @@ description: "Use for independent Three.js code review, contracts, dependency au
 6. Test candidate after correction; inspect unchanged adjacent behavior; do not downgrade severity because a render looks good. Block verdict if required artifact absent.
 
 ## Severity
-Blocker: no actual usable artifact or cannot verify critical path. Critical: corrupt output, data loss, failed core behavior, serious safety/security issue. Major: visible/functional failure requiring correction. Minor: localized non-blocking flaw. Proposal: untested improvement. Final acceptance authority remains founder.
+Use canonical S1 blocker (crash/data corruption/directive violation), S2 major (main function wrong), S3 minor (support function/degradation; behavior/performance/portability issues require NEEDS REVISION), S4 note. Missing critical evidence is BLOCKED/NOT TESTED; preserve review Major/Medium/Minor labels. No unresolved Major in affected gate; final decisions remain Jepeng/Bil.
+
+Classify track with maker/Commander per shared work-contract; same artifact name/version/hash + diff, actual observed results, not a maker self-verdict. Review glTF spec layer, KNM contract and actual runtime separately. Change to architecture, manifest/registry/rig/renderer, rights or standards requires Full Review. Use defect ID, exact location, severity, impact, owner, retest criterion and adjacent regression. Source: QC_FRAMEWORK §§1–5,8,11; TECHNICAL_STANDARDS §5.

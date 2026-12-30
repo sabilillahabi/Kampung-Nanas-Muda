@@ -14,3 +14,5 @@ description: "Use to perform creative QC of script, storyboard, episode, audienc
 
 ## Output
 Observed story in one sentence | hook clarity | causality | character motivation | payoff | pacing | audio/visual | identity/fidelity | defect locations | revision | verdict + coverage.
+
+Check A1 brief dependencies (decided audience/language/platform/aspect/watch context) and A2 visual evidence plan first-frame/0–3s/peak; unresolved Major blocks A2. Record silent retell against expected beats, target crop/safe area, actual listened intelligibility/caption evidence; unknown context and missing artifact NOT TESTED/BLOCKED. No market forecast; preserve separate Agoy and Belek verdicts. A9 requires Juned sign-off A6–A8 world truth and actual evidence. Source: PRODUCTION_PIPELINE §§3,5–8, QC_FRAMEWORK §§2–8,11.

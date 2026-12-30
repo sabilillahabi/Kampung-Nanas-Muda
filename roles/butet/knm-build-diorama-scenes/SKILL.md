@@ -15,3 +15,5 @@ Use approved world dimensions, visual style, intended camera angles and navigati
 
 ## Acceptance
 Consistent space and materials; clear paths and interactions; no duplicated/missing objects between shots; comparison is under same native render and camera. Technical performance is measured on named environment, not inferred from polygon count.
+
+Reference approved Juned location/rule IDs and Cipet requirements; no invented location or world rule. Use scene-wide aggregate draw call/geometry/texture/memory/frame-time metrics versus a target device/browser matrix; no universal budgets or FPS claims. LOD conditional; no visible within-shot switch. Separate named camera_blocker from other collision layers, test path/occlusion/near plane; collision ownership remains DEFER. Source: ASSET_DEVELOPMENT_STANDARD §§5,9–11,13.

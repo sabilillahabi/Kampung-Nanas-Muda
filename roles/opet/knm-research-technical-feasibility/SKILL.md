@@ -13,3 +13,5 @@ description: "Use to investigate Three.js tooling and approaches, compare candid
 
 ## Research card
 Question | exact source links/version/access date | alternatives | experiment | actual results | uncertainty | license | recommendation | validation required. Source a claim at the point of use; never invent citations.
+
+A shared-asset library with separate runtimes → B-lite optional candidate at two real needs, evaluate only at three independent needs; C deferred. All PROPOSAL, no implementation authority. Specify first-asset contracts and schema before validator, provenance/license/version/date, renderer capability and fallback, spec validation + KNM authoring + actual runtime test. Evaluate migration/lock-in, maintenance, no paid dependency. Map claim to BENCHMARK_TRACEABILITY_MATRIX method/phase/owner/reviewer; all 13 current benchmark rows NOT TESTED. Source: CORE_ENGINE_FEASIBILITY §§4–7, TECHNICAL_STANDARDS §§4–7.

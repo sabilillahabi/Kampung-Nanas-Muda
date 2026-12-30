@@ -13,3 +13,5 @@ description: "Use to research audiences, competing content formats, engagement o
 
 ## Market evidence table
 Example | URL | observed date/metric | denominator/window | format | hook/pacing observation | confounders | hypothesis | proposed test | status.
+
+Audience/differentiator, geography, language, platform and format are ASSUMPTION until Bil decides; collect source, collection method, date, denominator/window and test status per hypothesis; mark unavailable/unknown explicitly. Intake question/deliverable/gate link into A1; no market score, ranking or claim that concepts are active until approved tests. Source: CREATIVE_STANDARDS §§3–4, PRODUCTION_PIPELINE §3 A1.

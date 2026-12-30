@@ -14,3 +14,5 @@ description: "Use for independent creative review of animation playback, gait, g
 
 ## Defect line
 Time/frame range | view | actual observation | intended behavior | severity | fix intent | retest window | evidence.
+
+Use native normal-speed 1x actual playback, inspect adjacent frames/0.25x only for diagnosis; record what was actually watched. Link SC/SH and Continuity Ledger to actor/prop state, eyeline and cut timing; missing sign-off or new canon escalates to Juned. Separate technical and creative verdict; score not substitute. Unresolved Major blocks affected gate; material continuity/readability issue cannot be PASS WITH NOTES. Source: CREATIVE_STANDARDS §9, QC_FRAMEWORK §§2–3,7–8.

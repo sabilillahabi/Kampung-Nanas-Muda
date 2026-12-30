@@ -13,3 +13,5 @@ description: "Use to design and procedurally model original stylized Three.js ch
 
 ## Acceptance
 Look at silhouette before mesh metrics; proportion, hand grip, mouth construction and materials must remain readable. No arbitrary universal polycount: benchmark against target workload. Rig-ready is not rig-tested. Use one minimal revision focused on failed volumes, then retest all neighboring shapes.
+
+Apply only the assigned IP identity sheet and rig profile: no default universal humanoid or legacy character reuse. Reference Juned character_id (null if unavailable; unresolved identity blocks work); schema, geometry/texture/bone budgets and tolerances remain PROPOSAL/NOT TESTED. Capture hero/support/background shot class, distance and neutral/posed evidence; Cipet defines silhouette/value contrast/relative scale needs, Belek verifies actual artifact. glTF/GLB candidate must pass spec/KNM contract plus runtime skinning and playback in authorized test. Source: ASSET_DEVELOPMENT_STANDARD §§2–7,11,13; QC_FRAMEWORK §6.

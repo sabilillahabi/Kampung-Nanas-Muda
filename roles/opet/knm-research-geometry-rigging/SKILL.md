@@ -13,3 +13,5 @@ Identify target shape, silhouette, deformation requirements, geometric tolerance
 
 Design minimal reproducible fixtures: irregular loft, bent joint, mirrored side, released prop, hinge near mesh. Compare quantitative metrics and rendered closeups with same view. Test extreme cases and cost as well as nominal.
 Deliver algorithm choice, pseudocode or approved POC, exact assumptions, geometry/pose evidence, known degeneracy, metrics and integration recommendation to Butet/Aboy/Agoy. Thresholds remain proposed until measured against project quality.
+
+Do not design a universal skeleton: target one named, versioned rig profile and body class. Separate authored data vs runtime IK, collision ownership and tolerances DEFER/NOT TESTED. Geometry contracts from first asset (axes, unit, scale, pivots/sockets, IDs, collision profiles); evaluate candidate glTF contract, validator and actual skin/clip playback separately. Material change to manifest/rig standard = Full Review. Source: ASSET_DEVELOPMENT_STANDARD §§2,7–11; CORE_ENGINE_FEASIBILITY §§4–7.

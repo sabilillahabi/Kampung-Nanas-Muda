@@ -13,3 +13,5 @@ description: "Use to build original visual direction reference boards, analyze v
 
 ## Reference card
 Source + creator + rights | visual observation | transferable abstract trait | original interpretation | evidence crop/time | implementation owner | risk | status.
+
+Register direct + anti-reference, reference_id, exact source/date/creator and rights status (unknown/blocked cannot underpin differentiation). Compare reusable visual grammar, not exact IP, across matched shot/crop; identify concrete difference, risk, and criterion with source. Connect to IP Identity Card, Cipet first-frame/0–3 s/peak plan, Belek actual acceptance; visual identity remains PROPOSAL. Source: CREATIVE_STANDARDS §§3,7–8.

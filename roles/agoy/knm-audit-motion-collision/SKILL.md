@@ -13,3 +13,5 @@ description: "Use for independent animation trajectory, foot sliding, object-sta
 7. Report units, exact intervals/frames, sampling rate, max gaps, threshold, worst evidence, test type, limitations and verdict. A zero result in samples cannot prove all frames. Retest repair with same trace settings.
 
 Historical lesson: stale transforms, bag handles, shell boundaries and short collision windows can escape coarse checks. Don't accept a single endpoint, average or visual screenshot as conclusive.
+
+Tie evidence to clip rig_profile, shot/blocking marks, event timing and world transform samples, explicitly declared collision layer and proxy coverage. Ownership and tolerances DEFER/NOT TESTED; no implicit solver/collision approval. Unsampled or inaccessible intervals are NOT TESTED. Use canonical severity and risk track; actual playback reviewed separately by Belek. Source: ASSET_DEVELOPMENT_STANDARD §§8–9, QC_FRAMEWORK §§2–8.

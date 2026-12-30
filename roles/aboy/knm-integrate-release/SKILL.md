@@ -14,3 +14,5 @@ description: "Use when integrating independently made Three.js modules, packagin
 
 ## Release checklist
 Scope/gate, version, clean run, exact render settings, hashes, code review, creative review, known defects, license status, rollback source, final decision owner.
+
+Use shared risk-based QC and detached receipt: all release candidate claims name/version/hash; review actual candidate after material change, record adjacent retest and unresolved notes. Stage only authorized artifacts; contribution and version manifests refer to one canonical receipt, no recursive self-hash. Keep historical packages immutable. OS r5 + errata and alignment authorization are distinct from installing skills, merging later production work or phase activation; stop at candidate submission. Source: KNOWLEDGE_MANAGEMENT §§2–4, QC_FRAMEWORK §§5,8,11.

@@ -1,8 +1,12 @@
 # Kampung Nanas Muda — Skill Library
 
-**V0.1.0-draft • for review, not deployed**
+**V0.2.0-draft • for review, not deployed**
 
 A greenfield skill library for an original Three.js animation, simulation and virtual-world studio. The repository contains procedural playbooks, role-specific review methods, portable diagnostic scripts, synthetic fixtures and a pack builder. It is not a production engine, asset library, or authorization to start an episode.
+
+## Governing baseline
+
+Founder-approved Master Operating System V1 r5 plus detached errata and residual notes lives in [operating-system/v1-approved](operating-system/v1-approved). Risk-Based QC is approved; SOP–Skill Alignment is authorized. This v0.2.0-draft candidate is **not installed**. Phase 01 NOT AUTHORIZED, Core Engine A→B-lite PROPOSAL, budget Rp0. See the [30-skill alignment trace](docs/SOP_SKILL_ALIGNMENT.md). The immutable v0.1.0-draft distribution remains archived.
 
 ## Skill catalog
 
@@ -33,7 +37,7 @@ python3 -m unittest discover -s tests -v
 python3 tools/build_packs.py --output dist
 ```
 
-Prebuilt draft role archives are in [distribution/v0.1.0-draft](distribution/v0.1.0-draft). Verify each checksum against the distribution manifest before testing.
+Prebuilt draft role archives are in [distribution/v0.2.0-draft](distribution/v0.2.0-draft). Verify each checksum against the distribution manifest before testing.
 
 The pack builder makes eight role ZIPs (each contains the four shared skills plus matching specialist skills), a master source ZIP, and a SHA-256 release manifest. ZIPs are distribution artifacts; source and history remain here. They are **drafts**, not proof of Muse installation compatibility.
 
@@ -51,5 +55,5 @@ Three.js only for 3D production, original creative direction, greenfield assets,
 
 ## Contributing
 
-See [development and rollout](docs/DEVELOPMENT.md). Propose changes against actual benchmark failures, create small reviewable revisions, and keep legacy production archives separate. Do not commit credentials, private conversation transcripts, internal deliverables, datasets with personal information, render caches or unlicensed assets to this public repository.
+See [development and rollout](docs/DEVELOPMENT.md). Propose changes against actual benchmark failures, create small reviewable revisions, and keep legacy production archives separate. Do not commit credentials, private conversation transcripts, unapproved internal deliverables, datasets with personal information, render caches or unlicensed assets to this public repository.
 

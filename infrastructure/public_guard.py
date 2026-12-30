@@ -5,6 +5,7 @@ Checks tracked files if a Git checkout is available. Otherwise scans the supplie
 development copy. It is not a substitute for human privacy review or secret scanning.
 """
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -14,6 +15,13 @@ ROOT = Path(__file__).resolve().parents[1]
 BANNED_SUFFIXES = {".pem",".key",".p12",".pfx",".mp4",".mov",".blend",".glb",".fbx",".wav",".mp3"}
 BANNED_DIRS = {".ssh","private","secrets","render-cache","credentials"}
 MAX_TEXT_BYTES = 2 * 1024 * 1024
+# Exact Founder-authorized public Phase 00 documents. Not a directory-wide exemption.
+APPROVED_OS = {
+    "operating-system/v1-approved/KNM_MASTER_OPERATING_SYSTEM_V1_r5.zip": (260883, "188609cc0703956fe02985e2b0e534a77034f51bfe376fe60d733eff0998fe95"),
+    "operating-system/v1-approved/KNM-P00-AGOY-DELTA-QC-R5-v1.pdf": (85384, "7e6c758dbea9c692f98badab26314aa17a7854e0deef77472cfe9a334ef9c4d9"),
+    "operating-system/v1-approved/KNM-P00-BELEK-TARGETED-DELTA-QC-R5-v1.pdf": (128943, "a3546c6d209f0acbd362074b856fa827344cccada06fbab4abc9bfa5dcbcf930"),
+    "operating-system/v1-approved/KNM-P00-ERRATA-IQC005-006-R5-v1.pdf": (80426, "2acc004f7a047756c55778f099da635965dd17fde10d1a8297491040a02fa1c0"),
+}
 PATTERNS = {
     "github token shape": re.compile(rb"\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})\b"),
     "private key header": re.compile(rb"-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----"),
@@ -40,6 +48,11 @@ def scan(root=ROOT):
             (lower.startswith(".env.") and lower!=".env.example") or p.suffix.lower() in BANNED_SUFFIXES or
             any(x.lower() in BANNED_DIRS for x in rel.parts[:-1])):
             issues.append({"path":name,"rule":"private/generated asset path or credential filename"});continue
+        if name in APPROVED_OS:
+            size,digest=APPROVED_OS[name]
+            if p.stat().st_size != size or hashlib.sha256(p.read_bytes()).hexdigest() != digest:
+                issues.append({"path":name,"rule":"approved OS artifact size/hash mismatch"})
+            continue
         if p.suffix.lower()==".zip":
             if len(rel.parts)!=3 or rel.parts[0]!="distribution" or not rel.parts[1].startswith("v"):
                 issues.append({"path":name,"rule":"archive outside versioned distribution"})

@@ -13,3 +13,6 @@ description: "Use as KNM commander to convert directives into scoped tasks, depe
 
 ## Example
 For character prototype: Butet builds silhouette and exported mesh; Opet researches deformable topology only if unresolved; Belek inspects multiview; Agoy measures geometry; corrections target findings; Aboy integrates after both receipts. Juned/Cipet need not run unless a story behavior is required.
+
+## Integration gates
+Read shared work-contract risk tracks; record maker-proposed and reviewer-confirmed track. For Full Review require actual specialist cross-review then Commander consolidation, separate Agoy/Belek verdicts, hash-bound delta, Jepeng and Bil. Keep one cross-review register and explicit ACCEPT / ACCEPT WITH MODIFICATION / REJECT / DEFER with reasons, owners and evidence; version intake adjudication is not a Founder decision. Send only relevant ready work; do not restart baseline or re-run proven capability by default. Phase 00 OS r5 is approved; alignment is authorized but deployment and Phase 01 are HOLD. Start no architecture prototype or IP. Source: ORGANIZATION_AND_JOBDESK, QC_FRAMEWORK §11, COLLABORATION_PROTOCOL §§3–4.
