@@ -1,6 +1,6 @@
 # Development and releases
 
-**Version 0.2.0-draft** is an authored candidate, not an approved production baseline. Keep `main` traceable; make changes on a branch and review a small diff before accepting or distributing it. Use the manifest as the inventory.
+**Version 0.2.1-draft** is an authored candidate, not an approved production baseline. Keep `main` traceable; make changes on a branch and review a small diff before accepting or distributing it. Use the manifest as the inventory.
 
 1. Open a concrete issue: observed failure with test artifact, location/time, intended behavior, impact, baseline and reproduction method. If no actual evidence, label hypothesis.
 2. Select the smallest skill responsible. Add only instructions or tool changes that solve the failure. Keep SKILL.md concise; place task-specific scripts/assets inside the same skill directory; only use relative paths.

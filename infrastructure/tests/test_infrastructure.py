@@ -30,7 +30,7 @@ class AuditTests(unittest.TestCase):
     def test_actual_skill_catalog(self):
         r=audit(ROOT)
         self.assertEqual(r["skills_audited"],30)
-        self.assertEqual(r["python_scripts"],6)
+        self.assertEqual(r["python_scripts"],9)
         self.assertEqual(r["errors"],[])
     def test_external_import(self):
         with tempfile.TemporaryDirectory() as tmp:

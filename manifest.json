@@ -1,6 +1,6 @@
 {
   "name": "KNM Skill Library",
-  "version": "0.2.0-draft",
+  "version": "0.2.1-draft",
   "status": "draft-not-installed",
   "shared": [
     "knm-work-contract",
@@ -57,210 +57,210 @@
       "name": "knm-work-contract",
       "role": "shared",
       "path": "shared-core/knm-work-contract",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-muse-relay",
       "role": "shared",
       "path": "shared-core/knm-muse-relay",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-evidence-versioning",
       "role": "shared",
       "path": "shared-core/knm-evidence-versioning",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-resource-governance",
       "role": "shared",
       "path": "shared-core/knm-resource-governance",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-orchestrate-production",
       "role": "aboy",
       "path": "roles/aboy/knm-orchestrate-production",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-architect-threejs",
       "role": "aboy",
       "path": "roles/aboy/knm-architect-threejs",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-integrate-release",
       "role": "aboy",
       "path": "roles/aboy/knm-integrate-release",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-model-characters",
       "role": "butet",
       "path": "roles/butet/knm-model-characters",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-build-modular-assets",
       "role": "butet",
       "path": "roles/butet/knm-build-modular-assets",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-rig-animate-threejs",
       "role": "butet",
       "path": "roles/butet/knm-rig-animate-threejs",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-build-diorama-scenes",
       "role": "butet",
       "path": "roles/butet/knm-build-diorama-scenes",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-design-world-canon",
       "role": "juned",
       "path": "roles/juned/knm-design-world-canon",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-specify-npc-behavior",
       "role": "juned",
       "path": "roles/juned/knm-specify-npc-behavior",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-design-story-concepts",
       "role": "juned",
       "path": "roles/juned/knm-design-story-concepts",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-write-screenplays",
       "role": "cipet",
       "path": "roles/cipet/knm-write-screenplays",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-plan-cinematic-shots",
       "role": "cipet",
       "path": "roles/cipet/knm-plan-cinematic-shots",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-design-audiovisual-timing",
       "role": "cipet",
       "path": "roles/cipet/knm-design-audiovisual-timing",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-research-technical-feasibility",
       "role": "opet",
       "path": "roles/opet/knm-research-technical-feasibility",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-research-geometry-rigging",
       "role": "opet",
       "path": "roles/opet/knm-research-geometry-rigging",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-research-simulation-rendering",
       "role": "opet",
       "path": "roles/opet/knm-research-simulation-rendering",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-research-visual-references",
       "role": "alek",
       "path": "roles/alek/knm-research-visual-references",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-research-audience-market",
       "role": "alek",
       "path": "roles/alek/knm-research-audience-market",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-benchmark-creative-hooks",
       "role": "alek",
       "path": "roles/alek/knm-benchmark-creative-hooks",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-audit-code-regressions",
       "role": "agoy",
       "path": "roles/agoy/knm-audit-code-regressions",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-audit-mesh-skin",
       "role": "agoy",
       "path": "roles/agoy/knm-audit-mesh-skin",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-audit-motion-collision",
       "role": "agoy",
       "path": "roles/agoy/knm-audit-motion-collision",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-profile-performance",
       "role": "agoy",
       "path": "roles/agoy/knm-profile-performance",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-review-visual-design",
       "role": "belek",
       "path": "roles/belek/knm-review-visual-design",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-review-motion-continuity",
       "role": "belek",
       "path": "roles/belek/knm-review-motion-continuity",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     },
     {
       "name": "knm-review-story-experience",
       "role": "belek",
       "path": "roles/belek/knm-review-story-experience",
-      "version": "0.2.0-draft",
+      "version": "0.2.1-draft",
       "status": "draft"
     }
   ]

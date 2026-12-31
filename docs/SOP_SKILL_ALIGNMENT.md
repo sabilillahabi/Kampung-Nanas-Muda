@@ -41,7 +41,7 @@ These are authored SOP-aligned instructions, not evidence of live agent complian
 
 ## Diagnostic dispositions
 
-All six pre-existing Python tools remain diagnostic only; no external dependencies or runtime engine changes. Existing tests plus additional boundary regressions cover them. See DIAGNOSTIC_CONTRACTS.md for exact inputs/exit codes.
+All six pre-existing Python tools remain unchanged and diagnostic only; no external dependencies or runtime engine changes. Existing tests plus additional boundary regressions cover them. See DIAGNOSTIC_CONTRACTS.md for exact inputs/exit codes.
 
 | Tool | Disposition and boundary |
 |---|---|
@@ -51,6 +51,10 @@ All six pre-existing Python tools remain diagnostic only; no external dependenci
 | audit_motion.py | Retained; stance per supplied labels and max gaps; missing samples not zero drift or continuous coverage. |
 | aabb_candidates.py | Retained; overlap candidates only, not collision acceptance. |
 | profile_frames.py | Retained; reductions of supplied samples after warmup; no GPU profiler or target-device claim. |
+
+## v0.2.1-draft focused extension
+
+The v0.2.0-draft table is retained as the underlying approved-OS trace. Three playbooks have targeted candidate guardrails: character numeric bounds/topology (ASSET_DEVELOPMENT_STANDARD §§2–7,11,13), shot prop/ownership/continuity (PRODUCTION_PIPELINE §§3,5–8), technical research and immutable package evidence (CORE_ENGINE_FEASIBILITY §§4–7; TECHNICAL_STANDARDS §§4–7; QC_FRAMEWORK and evidence/versioning). No other role instructions or approved OS artifacts change. Three new diagnostics cover only supplied geometry/ledger/bundle bytes; see DIAGNOSTIC_CONTRACTS.md. Native testing of this revision is NOT TESTED.
 
 ## Acceptance boundaries
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1-draft — targeted guardrails candidate
+
+- Character specification: verify world bounds, height/ground, triangle and edge diagnostics; distinguish sketch, synthetic and evaluated mesh evidence.
+- Cinematic shot planning: reconcile frame ranges, prop/hand boundaries, explicit ownership events and projected endpoint directions; require fallback ledger review.
+- Technical feasibility: strengthen primary/pinned claim evidence and deterministic comparison; refuse unapproved native descriptor changes, verify exact bundle bytes against a trusted receipt.
+- Add three portable read-only diagnostics with synthetic regression coverage. Prior role/master packages and approved OS remain unchanged. Native compatibility, effectiveness, actual production and deployment remain NOT TESTED/HOLD for this candidate.
+
 ## 0.2.0-draft — SOP–Skill Alignment candidate
 
 - Aligned all 30 playbooks to the approved OS r5, detached errata, and Founder approval of Risk-Based QC.
