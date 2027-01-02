@@ -6,7 +6,30 @@ A greenfield skill library for an original Three.js animation, simulation and vi
 
 ## Governing baseline
 
-Founder-approved Master Operating System V1 r5 plus detached errata and residual notes lives in [operating-system/v1-approved](operating-system/v1-approved). Risk-Based QC is approved; SOP–Skill Alignment is authorized. This v0.2.1-draft candidate is **not installed**. Phase 01 NOT AUTHORIZED, Core Engine A→B-lite PROPOSAL, budget Rp0. See the [30-skill alignment trace](docs/SOP_SKILL_ALIGNMENT.md). The immutable v0.1.0-draft and v0.2.0-draft distributions remain archived.
+Founder-approved Master Operating System V1 r5 plus detached errata and residual notes lives in [operating-system/v1-approved](operating-system/v1-approved). Risk-Based QC is approved; SOP–Skill Alignment is authorized. This v0.2.1-draft candidate is **not installed**. The Phase 01 NOT AUTHORIZED language in the archived Phase 00 baseline is historical, not the current project status. Core Engine A→B-lite remains PROPOSAL; budget Rp0. See the [30-skill alignment trace](docs/SOP_SKILL_ALIGNMENT.md). The immutable v0.1.0-draft and v0.2.0-draft distributions remain archived.
+
+## Current production checkpoint (2027-01-02)
+
+| Phase | Status |
+|---|---|
+| 00 — Master Operating System | CLOSED; Founder-approved baseline retained |
+| 01A — Animation Prototype | CLOSED |
+| 01B — Character & Motion Foundation | CLOSED; B2 V3 accepted |
+| 01C — Asset Library & Environment | CLOSED; revised warung/library accepted |
+| 01D — Integrated Animated Scene | CLOSED; V2 Independent QC PASS WITH NOTES, Founder ACC |
+| 02A — First Micro-Story Pilot | Pilot 001 Angin Pagi V3 Founder ACC recorded; further work requires a current directive |
+
+This is a documentation checkpoint, not approval of new work. Three.js only for KNM 3D production; Core Engine PROPOSAL; budget Rp0; publishing HOLD; Skill Library deployment HOLD. The operational production packages and their approved versions remain separate from this repository. The repository is not a substitute for those files, and contains no new production footage or assets from this update.
+
+### Repository reference in each Master Directive
+
+- Aboy and each assigned role must identify this repository, the exact pinned commit or approved archive SHA-256, and the relevant role/playbook paths. Do not rely on a remembered summary or the mutable `main` branch as an exact source.
+- Also identify the applicable Founder-approved directive, production artifact baseline/version, and its manifest/checksum. Production authorization comes from the Founder, not repository availability.
+- If an existing local clone is available, fetch updates without overwriting production work; verify the requested revision via `git rev-parse HEAD` after checking out the pinned commit in an isolated reference checkout. A missing/inaccessible baseline is BLOCKED, not silently replaced.
+- While deployment is HOLD, read only applicable authorized documentation as reference; do not install, activate, bulk import, or modify skills. Skill catalogue entries are draft guidance subordinate to approved briefs.
+- On handoff report the resolved commit, paths actually consulted, artifact versions, evidence, deviations, and any unresolved access. Do not claim automatic synchronization, native activation or production parity without evidence.
+
+See [role activation](docs/ROLE_ACTIVATION.md) and [compatibility](docs/COMPATIBILITY.md). Historical approvals and distribution archives remain unchanged.
 
 ## Skill catalog
 
