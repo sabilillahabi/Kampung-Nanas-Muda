@@ -1,6 +1,6 @@
 # Role activation and handoff
 
-Deployment HOLD; follow approved OS r5 + detached errata and the Founder Risk-Based QC decision. Phase 01 remains NOT AUTHORIZED. Use a skill only when it matches the task and the artifact exists. Avoid loading all skills for every message. Discover via frontmatter description, open the relevant SKILL.md, then load scripts/assets only when a matching diagnostic is needed.
+Deployment HOLD; follow approved OS r5 + detached errata and the Founder Risk-Based QC decision. See the [current production checkpoint](../README.md#current-production-checkpoint-2027-01-02); historical Phase 01 restrictions do not supersede later Founder-approved directives. During HOLD, applicable documentation may be read as reference, but native skill installation/activation is not authorized. Avoid loading all skills for every message. After separately authorized deployment, discover via frontmatter description and load only task-relevant skills and resources.
 
 | Role | Select skill by task | Handoff |
 |---|---|---|
@@ -13,6 +13,10 @@ Deployment HOLD; follow approved OS r5 + detached errata and the Founder Risk-Ba
 | Alek | research-visual-references for transferable traits; research-audience-market for observed metrics; benchmark-creative-hooks for comparative ideas | sourced reference/observations and hypotheses |
 | Agoy | audit-code-regressions for source; audit-mesh-skin for mesh arrays; audit-motion-collision for time samples; profile-performance for frame times | exact candidate, test coverage, defects/retest |
 | Belek | review-visual-design for images; review-motion-continuity for playback; review-story-experience for viewer interpretation | evidence timecodes/views, creative verdict |
+
+## Directive reference and evidence
+
+Each assignment must identify the pinned repository revision, applicable role paths, approved production artifact baseline and directive. Verify the revision and report which files were actually consulted; a link in a prompt is not proof of access or activation. Never substitute an unapproved skill or modify the baseline to resolve a conflict. See the README for the reference procedure.
 
 ## Boundaries
 
