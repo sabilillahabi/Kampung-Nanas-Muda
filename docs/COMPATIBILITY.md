@@ -11,7 +11,7 @@ Installation/deployment remains HOLD. These steps are a future, separately autho
 3. Confirm the actual Muse import format and file size limits from working example or UI. If only single-skill upload exists, use a single directory package consistent with that format; don't assume the role ZIP is directly installable. Do not change permissions or supply account credentials. A descriptor not present in the pinned source must never be added to a test package ad hoc. If required, stop and propose a new versioned format for separate approval.
 4. With approval, install one harmless shared skill (evidence/versioning) in the test environment. Verify discovery, targeted activation vs unrelated prompt, and resource-file accessibility. Run helper with the synthetic fixture; if execution unavailable, the skill's manual procedure remains usable and script execution is NOT TESTED.
 5. Validate one specialist per role with [acceptance cases](../benchmarks/ACCEPTANCE_CASES.md), separately from production. Record exact imported revision, input/output, time, failures and rollback. Only then choose which role pack to approve.
-6. Keep Phase 01 NOT AUTHORIZED and skill deployment HOLD until distinct approval; this library doesn't authorize production or alter any operational standard without founder approval.
+6. Keep skill deployment HOLD until distinct Founder approval. Production phases are governed by subsequent scope-specific Founder directives, not the historical Phase 00 snapshot. See the [current production checkpoint](../README.md#current-production-checkpoint-2027-01-02); this library does not itself authorize production or change any operational standard.
 
 ## Observations vs assumptions
 
@@ -22,7 +22,7 @@ Installation/deployment remains HOLD. These steps are a future, separately autho
 | ZIP receipt | Aboy→Agoy/Belek r5 reported in targeted delta QC (260883 bytes); other legs/sizes NOT TESTED |
 | Global shared filesystem | Not established; per-connection folders reportedly isolated |
 | GitHub public repository | Distribution location, not evidence of direct Muse import |
-| Automatic syncing/update | NOT TESTED |
+| Automatic syncing/update | NOT TESTED; use a verified pinned reference checkout |
 | Import of SKILL.md plus scripts/assets | NOT TESTED |
 | Role ZIP and master ZIP directly installable | NOT TESTED; archive format is a distribution convenience |
 | Multiple skills activation/precedence | NOT TESTED |
